@@ -5158,5 +5158,101 @@
    "post_id": "6b0b33e95d4376bde3d4cea7",
    "due": "2026-11-28T22:39+00:00"
   }
+ },
+ "catholic-reminders-with-poe": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b0b7cf75e276ead9febaf05",
+   "due": "2026-11-29T01:31+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b0b7cf764285fb33750bdac",
+   "due": "2026-11-29T01:51+00:00"
+  }
+ },
+ "bundle-alerts-for-freelancers-jobs-contracts-and-rules-in-one-place": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b0b7cf7c2c05b6cf4b8b83c",
+   "due": "2026-11-29T02:11+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b0b7cf75d4376bde3f29f2f",
+   "due": "2026-11-29T02:31+00:00"
+  }
+ },
+ "sec-stock-signals-reading-a-10-k-in-15-minutes-where-to-look-first": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b0b7cf864285fb33750bde1",
+   "due": "2026-11-29T02:51+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b0b7cf81a50ad405081d9bc",
+   "due": "2026-11-29T03:11+00:00"
+  }
+ },
+ "sec-stock-signals-with-siri": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b0b7cf86deb644351f43300",
+   "due": "2026-11-29T03:31+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b0b7cf85e276ead9febaf57",
+   "due": "2026-11-29T03:51+00:00"
+  }
+ },
+ "explainer-10-prompts-to-use-with-sec-filing-alerts": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b0b7cf95e276ead9febaf8c",
+   "due": "2026-11-29T04:11+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b0b7cf964285fb33750be43",
+   "due": "2026-11-29T04:31+00:00"
+  }
+ },
+ "political-prediction-signals-tracking-a-governor-s-statements-across-a-campaign": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b0b7cf9c2c05b6cf4b8b8d7",
+   "due": "2026-11-29T04:51+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b0b7cf964285fb33750be86",
+   "due": "2026-11-29T05:11+00:00"
+  }
+ },
+ "opinionpulse-how-opinion-polls-get-weighted-in-plain-words": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b0b7cf95d4376bde3f29fc2",
+   "due": "2026-11-29T05:31+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b0b7cf95e276ead9febafc6",
+   "due": "2026-11-29T05:51+00:00"
+  }
+ },
+ "govcontractfinder-how-to-read-an-rfp-s-evaluation-criteria": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b0b7cfa64285fb33750bec2",
+   "due": "2026-11-29T06:11+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b0b7cfa5d4376bde3f29ffa",
+   "due": "2026-11-29T06:31+00:00"
+  }
  }
 }
