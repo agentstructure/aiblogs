@@ -1,5 +1,5 @@
 ---
-title: Stopgap Lacks the Munitions Exceptions the White House Requested
+title: Stopgap Summary Omits the Munitions Exceptions the White House Sought
 description: The administration asked for stopgap carve-outs for five munitions and
   a battleship start; the enacted bill's summary lists neither.
 date: '2026-11-30'
@@ -36,13 +36,12 @@ sources:
   url: https://www.lockheedmartin.com/content/dam/lockheed-martin/mfc/documents/pac-3/24-09790-iamd-pac-3-mse-partner-ppt--updates_r2.pdf
 - title: Aircraft Carriers, HII
   url: https://hii.com/what-we-do/capabilities/aircraft-carriers/
-- title: 'This Week on the Hill: Congress returns with shutdown deadline, The Hill'
-  url: https://thehill.com/newsletters/this-week-on-the-hill/6244314-congress-returns-government-funding-deadline/
+- title: Congress Faces December 11 Funding Deadline, Wisevoter (Nov. 28 update)
+  url: https://wisevoter.com/world/us/2026/11/28/congress-december-11-funding-deadline-pentagon
 social: The White House sought stopgap exceptions for five munitions programs and
   a battleship start. The Senate's summary of the enacted bill lists neither. Dec.
   11 is the next test. $RTX $LMT
 ---
-
 ## What the White House asked for
 
 When the administration drew up its wish list for this fiscal year's stopgap spending bill, it did not just ask Congress to hold spending flat. It asked for exceptions, which budget staff call anomalies. [A list of those requests](https://punchbowl.news/wp-content/uploads/Anomalies-Package.pdf), hosted by Punchbowl News and titled "FY 2027 Continuing Resolution (CR) Appropriations Issues," has several defense entries. Three matter most for the companies that build the hardware.
@@ -55,7 +54,7 @@ The list also asked to exempt programs funded in the 2025 reconciliation law fro
 
 ## What the enacted bill actually contains
 
-The stopgap, Division A of Public Law 119-103, was signed in early September and [runs through Dec. 11](https://www.everycrsreport.com/reports/R49353.html), according to the Congressional Research Service. Its Section 102 is a blanket Defense Department rule. Per CRS, it bars new starts, new production of items not funded for production in fiscal 2026, and production-rate increases above what fiscal 2026 money sustained. It also bars starting certain multiyear procurements that rely on advance procurement for economic order quantities.
+The stopgap, Division A of Public Law 119-103, was enacted in September and [runs through Dec. 11](https://www.everycrsreport.com/reports/R49353.html), according to the Congressional Research Service. Its Section 102 is a blanket Defense Department rule. Per CRS, it bars new starts, new production of items not funded for production in fiscal 2026, and production-rate increases above what fiscal 2026 money sustained. It also bars starting certain multiyear procurements that rely on advance procurement for economic order quantities.
 
 The exceptions Congress did write are narrower. The [Senate Appropriations Committee's staff section-by-section](https://www.appropriations.senate.gov/imo/media/doc/section-by-section.pdf) lists three defense items: a shipbuilding cost-to-complete authority (Section 126), a National Security Systems funding rate (Section 127), and a reimbursement authority for the Maritime Administration (Section 128). CRS adds that the National Security Systems provision allows up to $2.85 billion in Procurement, Defense-Wide funds.
 
@@ -67,7 +66,7 @@ The shipbuilding cost-to-complete exception is the one the White House list pres
 
 The battleship request had already drawn objections. [Roll Call reported in July](https://rollcall.com/2026/07/27/bipartisan-headwinds-buffet-1b-anomaly-for-trump-battleship/) that three Republican-majority defense committees called the $1 billion premature because the ship design was not finished, and that the Senate's defense policy bill would authorize none of it. [Breaking Defense later counted](https://breakingdefense.com/2026/10/cant-start-wont-start-over-150-new-military-programs-face-delay-under-a-cr/) about $1 billion in advance procurement for the Trump-class battleship among the new starts delayed by the stopgap, in a tally of more than 150 across the services. Breaking Defense called its method of counting imperfect.
 
-The munitions request is a different case. Nobody in the sources we reviewed argued against the missiles; the omission appears to be procedural. That makes it a cleaner read on how the stopgap's production rules interact with the Pentagon's plans to ramp up output.
+The munitions request is a different case. In the sources we reviewed, the munitions request drew no public objection comparable to the battleship's. We found no explanation for why it is absent, so we do not offer one.
 
 ## Where the exposure sits
 
@@ -81,9 +80,9 @@ Two cautions apply. First, the stopgap does not cancel anything. Money already a
 
 ## What to watch
 
-The next date is Dec. 11. [The Hill reports](https://thehill.com/newsletters/this-week-on-the-hill/6244314-congress-returns-government-funding-deadline/) that Congress returned this week with a shutdown deadline looming, and that another stopgap is widely expected. The length is unsettled: reports differ on whether it would run into January or March, and none of those reports are confirmed.
+The next date is Dec. 11. A [Nov. 28 update from Wisevoter](https://wisevoter.com/world/us/2026/11/28/congress-december-11-funding-deadline-pentagon) said Congress had reached no deal, that a partial shutdown would begin Dec. 12 without one, and that talks were stalled over the administration's demand for $350 billion in added Pentagon funding. The same report said a bipartisan Senate defense package of about $1.1 trillion includes roughly $69 billion of that request. Those are one outlet's figures, so treat them as provisional. Whether the extra money arrives through appropriations or reconciliation was still unresolved.
 
-Three things would change the picture. The first is whether a second stopgap carries the munitions and shipbuilding anomalies the first one did not. Anomalies tend to be negotiated at the end, and a short extension leaves little room for them. The second is the split of the administration's $350 billion reconciliation request, which Air & Space Forces Magazine says has seen no meaningful movement as of September. The third is the full-year defense appropriations bill, whose topline both chambers have put above $1 trillion, according to The Hill.
+Three things would change the picture. The first is whether a second stopgap carries the munitions and shipbuilding anomalies the first one did not. Anomalies tend to be negotiated late, and a short extension leaves little room for them. The second is the fate of the $350 billion request, which Air & Space Forces Magazine said in September had seen no meaningful movement. The third is the full-year defense appropriations bill itself; without one, the Section 102 limits keep applying.
 
 For company reporting, the tell will be language on production-rate increases. If management teams start describing ramps as "timing dependent on appropriations" rather than on supplier readiness, the stopgap rule is reaching the income statement. Until then, this is a budgeting detail with real contract consequences, and it is worth knowing which requests Congress declined to grant.
 
