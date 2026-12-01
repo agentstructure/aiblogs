@@ -5398,5 +5398,125 @@
    "post_id": "6b0cdbd93e3c74012209f5e4",
    "due": "2026-11-30T07:28+00:00"
   }
+ },
+ "political-prediction-signals-with-msty": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b0e2b837378ab8d190b650c",
+   "due": "2026-12-01T02:20+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b0e2b8496b3c445a8b020fe",
+   "due": "2026-12-01T02:40+00:00"
+  }
+ },
+ "opinionpulse-with-msty": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b0e2b847378ab8d190b6538",
+   "due": "2026-12-01T03:00+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b0e2b849c075e0c0e2e80cb",
+   "due": "2026-12-01T03:20+00:00"
+  }
+ },
+ "clinicaltracker-with-msty": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b0e2b84cc53e2ea4f3b6b2f",
+   "due": "2026-12-01T03:40+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b0e2b843fa20eae53cd0171",
+   "due": "2026-12-01T04:00+00:00"
+  }
+ },
+ "bundle-alerts-for-teachers-rules-events-and-jobs": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b0e2b859c075e0c0e2e8108",
+   "due": "2026-12-01T04:20+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b0e2b8580dc8b4d7f3ac5d8",
+   "due": "2026-12-01T04:40+00:00"
+  }
+ },
+ "explainer-10-prompts-to-use-with-federal-register-alerts": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b0e2b853fa20eae53cd019b",
+   "due": "2026-12-01T05:00+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b0e2b85cc53e2ea4f3b6b7a",
+   "due": "2026-12-01T05:20+00:00"
+  }
+ },
+ "explainer-10-prompts-to-use-with-federal-contract-alerts": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b0e2b85cc53e2ea4f3b6ba0",
+   "due": "2026-12-01T05:40+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b0e2b8596b3c445a8b0218d",
+   "due": "2026-12-01T06:00+00:00"
+  }
+ },
+ "opinionpulse-why-one-poll-is-never-the-whole-story": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b0e2b863fa20eae53cd021c",
+   "due": "2026-12-01T06:20+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b0e2b86cc53e2ea4f3b6bc8",
+   "due": "2026-12-01T06:40+00:00"
+  }
+ },
+ "govcontractfinder-past-performance-how-to-show-it-when-you-re-new": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b0e2b863fa20eae53cd0251",
+   "due": "2026-12-01T07:00+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b0e2b863fa20eae53cd0278",
+   "due": "2026-12-01T07:20+00:00"
+  }
+ },
+ "sec-stock-signals-risk-factors-how-to-spot-what-s-new-year-over-year": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b0e2b869c075e0c0e2e81b7",
+   "due": "2026-12-01T07:40+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b0e2b8680dc8b4d7f3ac798",
+   "due": "2026-12-01T08:00+00:00"
+  }
+ },
+ "political-prediction-signals-how-a-single-post-can-swing-a-market-and-why-it-often-doesn-": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b0e2b8796b3c445a8b024d8",
+   "due": "2026-12-01T08:20+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b0e2b87cc53e2ea4f3b6c34",
+   "due": "2026-12-01T08:40+00:00"
+  }
  }
 }
