@@ -5638,5 +5638,125 @@
    "post_id": "6b0ff90acff421dcd022b643",
    "due": "2026-12-02T17:30+00:00"
   }
+ },
+ "political-prediction-signals-the-difference-between-a-rumor-market-and-an-event-market": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b1185140486f6e45300d3b7",
+   "due": "2026-12-03T15:19+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b118515b513ce20872b4bc6",
+   "due": "2026-12-03T15:39+00:00"
+  }
+ },
+ "sec-stock-signals-with-le-chat": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b11851550865cf0574a2dcb",
+   "due": "2026-12-03T15:59+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b118515b513ce20872b4c0e",
+   "due": "2026-12-03T16:19+00:00"
+  }
+ },
+ "opinionpulse-tracking-public-opinion-on-a-product-launch": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b118516a4f6933b6cc9ee36",
+   "due": "2026-12-03T16:39+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b118516856820aba06580e7",
+   "due": "2026-12-03T16:59+00:00"
+  }
+ },
+ "fedregtracker-following-a-proposed-rule-through-its-comment-docket": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b118516a4f6933b6cc9eea0",
+   "due": "2026-12-03T17:19+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b1185170e91d24230d782a5",
+   "due": "2026-12-03T17:39+00:00"
+  }
+ },
+ "govcontractfinder-capability-statements-that-get-read": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b1185170486f6e45300d555",
+   "due": "2026-12-03T17:59+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b118517856820aba0658169",
+   "due": "2026-12-03T18:19+00:00"
+  }
+ },
+ "rolerank-how-to-organize-a-job-search-in-a-spreadsheet-and-text-alert": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b11851850865cf0574a2efb",
+   "due": "2026-12-03T18:39+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b118518856820aba06581df",
+   "due": "2026-12-03T18:59+00:00"
+  }
+ },
+ "realty-bingo-with-openwebui": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b1185180e91d24230d78508",
+   "due": "2026-12-03T19:19+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b11851950865cf0574a2f65",
+   "due": "2026-12-03T19:39+00:00"
+  }
+ },
+ "political-prediction-signals-with-openwebui": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b118519a4f6933b6cc9f2d3",
+   "due": "2026-12-03T19:59+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b118519a4f6933b6cc9f309",
+   "due": "2026-12-03T20:19+00:00"
+  }
+ },
+ "localeventstracker-with-openwebui": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b11851a0486f6e45300d6b2",
+   "due": "2026-12-03T20:39+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b11851a0486f6e45300d6f7",
+   "due": "2026-12-03T20:59+00:00"
+  }
+ },
+ "catholic-reminders-with-librechat": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b11851aa4f6933b6cc9f377",
+   "due": "2026-12-03T21:19+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b11851a50865cf0574a3006",
+   "due": "2026-12-03T21:39+00:00"
+  }
  }
 }
