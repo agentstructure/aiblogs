@@ -5758,5 +5758,89 @@
    "post_id": "6b11851a50865cf0574a3006",
    "due": "2026-12-03T21:39+00:00"
   }
+ },
+ "realty-bingo-open-house-strategy-using-alerts": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b127d5fbfab66921bda8439",
+   "due": "2026-12-04T08:59+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b127d5fd629580522a12465",
+   "due": "2026-12-04T09:19+00:00"
+  }
+ },
+ "clinicaltracker-what-estimated-completion-date-means-and-doesn-t": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b127d60d3e9383dde61d0fe",
+   "due": "2026-12-04T09:39+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b127d60d629580522a124f1",
+   "due": "2026-12-04T09:59+00:00"
+  }
+ },
+ "localeventstracker-local-theater-and-symphony-season-alerts": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b127d608bc82fb2c61c8fa3",
+   "due": "2026-12-04T10:19+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b127d60bfab66921bda84e7",
+   "due": "2026-12-04T10:39+00:00"
+  }
+ },
+ "catholic-reminders-the-saints-for-each-month": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b127d61d3e9383dde61d15b",
+   "due": "2026-12-04T10:59+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b127d61d629580522a12547",
+   "due": "2026-12-04T11:19+00:00"
+  }
+ },
+ "bundle-alerts-for-farmers-and-ranchers-usda-rules-and-local-events": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b127d615735135501416acd",
+   "due": "2026-12-04T11:39+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b127d618bc82fb2c61c8fd3",
+   "due": "2026-12-04T11:59+00:00"
+  }
+ },
+ "roundup-hands-free-alerts-in-the-car-in-the-kitchen-and-on-a-walk": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b127d628bc82fb2c61c9000",
+   "due": "2026-12-04T12:19+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b127d625735135501416afa",
+   "due": "2026-12-04T12:39+00:00"
+  }
+ },
+ "explainer-10-prompts-to-use-with-listing-alerts": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b127d62bfab66921bda856c",
+   "due": "2026-12-04T12:59+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b127d62d629580522a125c0",
+   "due": "2026-12-04T13:19+00:00"
+  }
  }
 }
