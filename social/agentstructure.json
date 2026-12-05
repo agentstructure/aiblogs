@@ -5986,5 +5986,53 @@
    "post_id": "6b137d0beaa13026b63289ec",
    "due": "2026-12-05T08:10+00:00"
   }
+ },
+ "realty-bingo-with-librechat": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b1474786f7991d6c5de0130",
+   "due": "2026-12-05T20:45+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b147478b4760ec00e131775",
+   "due": "2026-12-05T21:05+00:00"
+  }
+ },
+ "political-prediction-signals-with-librechat": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b147478917a597feb56bd87",
+   "due": "2026-12-05T21:25+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b1474796f7991d6c5de0180",
+   "due": "2026-12-05T21:45+00:00"
+  }
+ },
+ "opinionpulse-with-librechat": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b147479917a597feb56bdc6",
+   "due": "2026-12-05T22:05+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b1474791c202fc1dc1f7916",
+   "due": "2026-12-05T22:25+00:00"
+  }
+ },
+ "clinicaltracker-with-librechat": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b14747ab4760ec00e131853",
+   "due": "2026-12-05T22:45+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b14747a6f7991d6c5de0218",
+   "due": "2026-12-05T23:05+00:00"
+  }
  }
 }
