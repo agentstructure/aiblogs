@@ -5890,5 +5890,101 @@
    "post_id": "6b1327ead295acd3383c881b",
    "due": "2026-12-04T23:26+00:00"
   }
+ },
+ "explainer-10-prompts-to-use-with-event-alerts": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b137d067dfe7571aa2155cc",
+   "due": "2026-12-05T03:10+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b137d067dfe7571aa215617",
+   "due": "2026-12-05T03:30+00:00"
+  }
+ },
+ "sec-stock-signals-8-k-item-numbers-decoded-which-ones-matter-most": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b137d06a9e9f3efc0f62af2",
+   "due": "2026-12-05T03:50+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b137d07791eaf0af2463287",
+   "due": "2026-12-05T04:10+00:00"
+  }
+ },
+ "bundle-alerts-for-truckers-and-fleets-transportation-rules-and-notices": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b137d07a9e9f3efc0f62b35",
+   "due": "2026-12-05T04:30+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b137d077dfe7571aa2156e1",
+   "due": "2026-12-05T04:50+00:00"
+  }
+ },
+ "opinionpulse-opinion-shifts-after-big-news-what-the-pattern-looks-like": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b137d087dfe7571aa215708",
+   "due": "2026-12-05T05:10+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b137d087dfe7571aa21574f",
+   "due": "2026-12-05T05:30+00:00"
+  }
+ },
+ "political-prediction-signals-following-senate-races-without-drowning-in-news": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b137d08791eaf0af24632dd",
+   "due": "2026-12-05T05:50+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b137d09eaa13026b6328739",
+   "due": "2026-12-05T06:10+00:00"
+  }
+ },
+ "rolerank-the-first-24-hours-after-a-job-posts-why-speed-helps": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b137d09553e4aa09ce0c94e",
+   "due": "2026-12-05T06:30+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b137d09791eaf0af246337d",
+   "due": "2026-12-05T06:50+00:00"
+  }
+ },
+ "govcontractfinder-registering-in-sam-gov-what-to-expect": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b137d0a7dfe7571aa215af0",
+   "due": "2026-12-05T07:10+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b137d0a7dfe7571aa215b2b",
+   "due": "2026-12-05T07:30+00:00"
+  }
+ },
+ "fedregtracker-agency-guidance-vs-regulation-what-binds-you": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b137d0aeaa13026b6328994",
+   "due": "2026-12-05T07:50+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b137d0beaa13026b63289ec",
+   "due": "2026-12-05T08:10+00:00"
+  }
  }
 }
