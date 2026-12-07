@@ -6166,5 +6166,101 @@
    "post_id": "6b15c66fe86a979a5a5a1fc1",
    "due": "2026-12-06T23:07+00:00"
   }
+ },
+ "bundle-alerts-for-real-estate-agents-listings-rules-and-local-events": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b16145ce32eb2caf20400ee",
+   "due": "2026-12-07T02:20+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b16145ce32eb2caf2040124",
+   "due": "2026-12-07T02:40+00:00"
+  }
+ },
+ "explainer-10-prompts-to-use-with-political-and-opinion-alerts": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b16145c1a952c2c383d7d43",
+   "due": "2026-12-07T03:00+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b16145c1a952c2c383d7d82",
+   "due": "2026-12-07T03:20+00:00"
+  }
+ },
+ "sec-stock-signals-tracking-spin-offs-and-mergers-through-filings": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b16145d33eb5c4cdc6102d9",
+   "due": "2026-12-07T03:40+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b16145dc706e62d5620205f",
+   "due": "2026-12-07T04:00+00:00"
+  }
+ },
+ "opinionpulse-following-opinion-in-swing-states-and-districts": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b16145de32eb2caf2040178",
+   "due": "2026-12-07T04:20+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b16145de32eb2caf204019f",
+   "due": "2026-12-07T04:40+00:00"
+  }
+ },
+ "political-prediction-signals-how-to-read-market-odds-the-day-after-a-debate": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b16145de32eb2caf20401de",
+   "due": "2026-12-07T05:00+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b16145ec54b0ff2c974678a",
+   "due": "2026-12-07T05:20+00:00"
+  }
+ },
+ "govcontractfinder-federal-contract-vehicles-explained-gsa-schedules-and-idiqs": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b16145ec54b0ff2c97467b0",
+   "due": "2026-12-07T05:40+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b16145ec54b0ff2c97467d7",
+   "due": "2026-12-07T06:00+00:00"
+  }
+ },
+ "rolerank-following-a-company-s-hiring-before-you-apply": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b16145ec706e62d5620218b",
+   "due": "2026-12-07T06:20+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b16145ec54b0ff2c974680b",
+   "due": "2026-12-07T06:40+00:00"
+  }
+ },
+ "fedregtracker-tracking-fda-rules-and-notices": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b16145e1a952c2c383d7e52",
+   "due": "2026-12-07T07:00+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b16145e33eb5c4cdc6103da",
+   "due": "2026-12-07T07:20+00:00"
+  }
  }
 }
