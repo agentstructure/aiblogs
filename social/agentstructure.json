@@ -6430,5 +6430,101 @@
    "post_id": "6b1894079c627bfde27ba607",
    "due": "2026-12-09T02:09+00:00"
   }
+ },
+ "explainer-how-to-turn-any-alert-into-a-calendar-event-with-your-ai": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b190a24b43ca8bee3a46d86",
+   "due": "2026-12-09T08:13+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b190a247d652fbdc8233ca8",
+   "due": "2026-12-09T08:33+00:00"
+  }
+ },
+ "bundle-alerts-for-accountants-rule-changes-and-filings": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b190a24a36ac38d49b3109c",
+   "due": "2026-12-09T08:53+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b190a2415c75033616bc9cb",
+   "due": "2026-12-09T09:13+00:00"
+  }
+ },
+ "sec-stock-signals-earnings-8-k-vs-the-10-q-what-shows-up-where": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b190a24b43ca8bee3a46dc7",
+   "due": "2026-12-09T09:33+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b190a25896e10bc6c9a39f2",
+   "due": "2026-12-09T09:53+00:00"
+  }
+ },
+ "opinionpulse-how-x-activity-relates-to-real-opinion-and-where-it-doesn-t": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b190a257d652fbdc8233d0a",
+   "due": "2026-12-09T10:13+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b190a25b43ca8bee3a46e0f",
+   "due": "2026-12-09T10:33+00:00"
+  }
+ },
+ "political-prediction-signals-ballot-measures-and-prediction-markets": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b190a2515c75033616bca0f",
+   "due": "2026-12-09T10:53+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b190a25b43ca8bee3a46e43",
+   "due": "2026-12-09T11:13+00:00"
+  }
+ },
+ "rolerank-career-pivots-from-teaching-to-tech-roles": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b190a26a36ac38d49b31214",
+   "due": "2026-12-09T11:33+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b190a26b43ca8bee3a46e6c",
+   "due": "2026-12-09T11:53+00:00"
+  }
+ },
+ "govcontractfinder-finding-agency-forecasts-of-upcoming-buys": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b190a26b43ca8bee3a46e92",
+   "due": "2026-12-09T12:13+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b190a26329a6542f16cc82b",
+   "due": "2026-12-09T12:33+00:00"
+  }
+ },
+ "fedregtracker-tracking-epa-rules-and-notices": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b190a26329a6542f16cc856",
+   "due": "2026-12-09T12:53+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b190a26329a6542f16cc888",
+   "due": "2026-12-09T13:13+00:00"
+  }
  }
 }
