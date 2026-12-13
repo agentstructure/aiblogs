@@ -6886,5 +6886,125 @@
    "post_id": "6b1ce143bc9ba00e324be261",
    "due": "2026-12-12T12:28+00:00"
   }
+ },
+ "fedregtracker-with-langdock": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b1e1ede5764005428565d7c",
+   "due": "2026-12-13T04:43+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b1e1edf4e5641fbcc9e56ed",
+   "due": "2026-12-13T05:03+00:00"
+  }
+ },
+ "clinicaltracker-with-langdock": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b1e1edfbee0e9daaebbf752",
+   "due": "2026-12-13T05:23+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b1e1edf4e5641fbcc9e56ef",
+   "due": "2026-12-13T05:43+00:00"
+  }
+ },
+ "sec-stock-signals-building-a-filing-watchlist-of-ten-companies": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b1e1edfbee0e9daaebbf753",
+   "due": "2026-12-13T06:03+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b1e1edf2efac0defcf665ba",
+   "due": "2026-12-13T06:23+00:00"
+  }
+ },
+ "roundup-notes-and-journaling-apps-as-an-alert-archive": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b1e1ee0bee0e9daaebbf76b",
+   "due": "2026-12-13T06:43+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b1e1ee04e5641fbcc9e56f3",
+   "due": "2026-12-13T07:03+00:00"
+  }
+ },
+ "political-prediction-signals-tracking-cabinet-announcements-and-the-markets-around-them": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b1e1ee074fb1334092f6547",
+   "due": "2026-12-13T07:23+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b1e1ee0cc218f1d9782d100",
+   "due": "2026-12-13T07:43+00:00"
+  }
+ },
+ "fedregtracker-tracking-department-of-labor-rules-and-notices": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b1e1ee04e5641fbcc9e56f4",
+   "due": "2026-12-13T08:03+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b1e1ee15764005428565d80",
+   "due": "2026-12-13T08:23+00:00"
+  }
+ },
+ "govcontractfinder-teaming-agreements-in-plain-language": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b1e1ee14e5641fbcc9e56f5",
+   "due": "2026-12-13T08:43+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b1e1ee174fb1334092f6548",
+   "due": "2026-12-13T09:03+00:00"
+  }
+ },
+ "opinionpulse-reading-crosstabs-without-a-statistics-degree": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b1e1ee12efac0defcf665d1",
+   "due": "2026-12-13T09:23+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b1e1ee14e5641fbcc9e56f6",
+   "due": "2026-12-13T09:43+00:00"
+  }
+ },
+ "rolerank-return-to-work-after-a-career-break-finding-roles": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b1e1ee15764005428565d82",
+   "due": "2026-12-13T10:03+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b1e1ee2cc218f1d9782d101",
+   "due": "2026-12-13T10:23+00:00"
+  }
+ },
+ "clinicaltracker-pediatric-trials-a-parent-s-guide-to-tracking": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b1e1ee25764005428565d83",
+   "due": "2026-12-13T10:43+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b1e1ee2bee0e9daaebbf76e",
+   "due": "2026-12-13T11:03+00:00"
+  }
  }
 }
