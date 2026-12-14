@@ -7006,5 +7006,125 @@
    "post_id": "6b1e1ee2bee0e9daaebbf76e",
    "due": "2026-12-13T11:03+00:00"
   }
+ },
+ "political-prediction-signals-with-langdock": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b1f66bb409ff95798ac48c6",
+   "due": "2026-12-14T04:02+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b1f66bbcc218f1d97e54ad8",
+   "due": "2026-12-14T04:22+00:00"
+  }
+ },
+ "localeventstracker-with-langdock": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b1f66bc5f81751efe47d589",
+   "due": "2026-12-14T04:42+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b1f66bcbee0e9daae1db536",
+   "due": "2026-12-14T05:02+00:00"
+  }
+ },
+ "catholic-reminders-with-dust": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b1f66bc4e5641fbcc00577b",
+   "due": "2026-12-14T05:22+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b1f66bd4e5641fbcc00577d",
+   "due": "2026-12-14T05:42+00:00"
+  }
+ },
+ "localeventstracker-food-and-drink-festivals": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b1f66bd409ff95798ac48ca",
+   "due": "2026-12-14T06:02+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b1f66bdbee0e9daae1db537",
+   "due": "2026-12-14T06:22+00:00"
+  }
+ },
+ "realty-bingo-how-to-compare-two-listings-with-your-ai": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b1f66bd4e5641fbcc005793",
+   "due": "2026-12-14T06:42+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b1f66be409ff95798ac48cb",
+   "due": "2026-12-14T07:02+00:00"
+  }
+ },
+ "catholic-reminders-first-friday-and-first-saturday-devotions": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b1f66be4e5641fbcc0057a2",
+   "due": "2026-12-14T07:22+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b1f66be5764005428b978fe",
+   "due": "2026-12-14T07:42+00:00"
+  }
+ },
+ "explainer-how-to-compare-two-alerts-side-by-side-with-your-ai": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b1f66bebee0e9daae1db539",
+   "due": "2026-12-14T08:02+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b1f66bf5764005428b978ff",
+   "due": "2026-12-14T08:22+00:00"
+  }
+ },
+ "bundle-alerts-for-new-parents-events-reminders-and-local-happenings": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b1f66bf409ff95798ac48cc",
+   "due": "2026-12-14T08:42+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b1f66bf5f81751efe47d598",
+   "due": "2026-12-14T09:02+00:00"
+  }
+ },
+ "bundle-alerts-for-college-students-jobs-events-and-reminders": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b1f66bf5f81751efe47d599",
+   "due": "2026-12-14T09:22+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b1f66c0cc218f1d97e54adc",
+   "due": "2026-12-14T09:42+00:00"
+  }
+ },
+ "explainer-how-to-set-quiet-hours-so-alerts-respect-your-day": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b1f66c0409ff95798ac48ce",
+   "due": "2026-12-14T10:02+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b1f66c04e5641fbcc0057ac",
+   "due": "2026-12-14T10:22+00:00"
+  }
  }
 }
