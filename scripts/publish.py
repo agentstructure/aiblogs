@@ -20,6 +20,7 @@ import html
 import json
 import re
 import sys
+import time
 import urllib.error
 import urllib.request
 
@@ -81,11 +82,20 @@ def endpoint_key(domain: str, path: str) -> tuple[str, str]:
 def send(url: str, data: dict, headers: dict) -> tuple[int, dict | str]:
     req = urllib.request.Request(url, data=json.dumps(data).encode(), method="POST", headers={
         "Content-Type": "application/json", "Accept": "application/json", "User-Agent": UA, **headers})
-    try:
-        with urllib.request.urlopen(req, timeout=60) as r:
-            status, body = r.status, r.read()
-    except urllib.error.HTTPError as e:
-        status, body = e.code, e.read()
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                status, body = r.status, r.read()
+            break
+        except urllib.error.HTTPError as e:
+            status, body = e.code, e.read()
+            break
+        except (urllib.error.URLError, TimeoutError, OSError) as e:
+            # The runner's network sometimes drops for a moment ("Network is unreachable").
+            # Retry, then report this post as failed so the other sites still publish.
+            if attempt == 2:
+                return 0, f"network error: {e}"[:200]
+            time.sleep(15 * (attempt + 1))
     try:
         return status, json.loads(body)
     except ValueError:
