@@ -7414,5 +7414,101 @@
    "post_id": "6b22fd02749bf374db609ddb",
    "due": "2026-12-16T23:39+00:00"
   }
+ },
+ "political-prediction-signals-policy-announcements-and-market-reactions-a-primer": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b233f299d055cc19db5e22a",
+   "due": "2026-12-17T02:02+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b233f2a9d055cc19db5e22b",
+   "due": "2026-12-17T02:22+00:00"
+  }
+ },
+ "sec-stock-signals-auditor-changes-and-other-filing-red-flags-explained-neutral": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b233f2aee13432a33a27201",
+   "due": "2026-12-17T02:42+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b233f2a5124c03760f6c1b3",
+   "due": "2026-12-17T03:02+00:00"
+  }
+ },
+ "opinionpulse-tracking-opinion-on-the-economy": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b233f2a5124c03760f6c1b4",
+   "due": "2026-12-17T03:22+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b233f2b9cdc00899a6c775b",
+   "due": "2026-12-17T03:42+00:00"
+  }
+ },
+ "clinicaltracker-heart-and-diabetes-trial-tracking": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b233f2b55ab2eb5f0348080",
+   "due": "2026-12-17T04:02+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b233f2bee13432a33a27203",
+   "due": "2026-12-17T04:22+00:00"
+  }
+ },
+ "fedregtracker-tracking-sec-rulemaking-through-the-federal-register": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b233f2c55ab2eb5f0348099",
+   "due": "2026-12-17T04:42+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b233f2cb6be098f59497420",
+   "due": "2026-12-17T05:02+00:00"
+  }
+ },
+ "rolerank-entry-level-roles-that-don-t-require-experience-you-don-t-ha": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b233f2c9d055cc19db5e22d",
+   "due": "2026-12-17T05:22+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b233f2c9cdc00899a6c775e",
+   "due": "2026-12-17T05:42+00:00"
+  }
+ },
+ "govcontractfinder-tracking-a-federal-agency-s-buying-patterns": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b233f2db6be098f59497421",
+   "due": "2026-12-17T06:02+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b233f2dee13432a33a2720c",
+   "due": "2026-12-17T06:22+00:00"
+  }
+ },
+ "realty-bingo-downsizers-finding-the-right-next-home": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b233f2d9cdc00899a6c7767",
+   "due": "2026-12-17T06:42+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b233f2d55ab2eb5f0348175",
+   "due": "2026-12-17T07:02+00:00"
+  }
  }
 }
