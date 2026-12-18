@@ -7654,5 +7654,53 @@
    "post_id": "6b248c9051188606e6066d07",
    "due": "2026-12-18T06:44+00:00"
   }
+ },
+ "realty-bingo-with-meingpt": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b2570b8582f23ac1bf7ff81",
+   "due": "2026-12-18T17:58+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b2570b8582f23ac1bf7ff93",
+   "due": "2026-12-18T18:18+00:00"
+  }
+ },
+ "political-prediction-signals-with-meingpt": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b2570b881f4f96425dba69a",
+   "due": "2026-12-18T18:38+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b2570b881f4f96425dba69b",
+   "due": "2026-12-18T18:58+00:00"
+  }
+ },
+ "localeventstracker-with-meingpt": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b2570b92b182f5020b82f5f",
+   "due": "2026-12-18T19:18+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b2570b981f4f96425dba69d",
+   "due": "2026-12-18T19:38+00:00"
+  }
+ },
+ "catholic-reminders-with-gumloop": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b2570b96fd6c774bcbc09d2",
+   "due": "2026-12-18T19:58+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b2570bae7c97fdf6b24f6a0",
+   "due": "2026-12-18T20:18+00:00"
+  }
  }
 }
