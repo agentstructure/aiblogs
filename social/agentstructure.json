@@ -7702,5 +7702,101 @@
    "post_id": "6b2570bae7c97fdf6b24f6a0",
    "due": "2026-12-18T20:18+00:00"
   }
+ },
+ "political-prediction-signals-what-implied-probability-means-in-everyday-words": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b25d2032b6ec5ec494c4dcc",
+   "due": "2026-12-19T00:53+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b25d204f769fff11518463c",
+   "due": "2026-12-19T01:13+00:00"
+  }
+ },
+ "sec-stock-signals-what-a-schedule-13d-tells-you-about-an-activist-stake": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b25d2040f5247b3d5a10670",
+   "due": "2026-12-19T01:33+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b25d2042b6ec5ec494c4dcd",
+   "due": "2026-12-19T01:53+00:00"
+  }
+ },
+ "govcontractfinder-it-contracts-finding-the-ones-that-fit-a-small-shop": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b25d20547b676a5063d67c6",
+   "due": "2026-12-19T02:13+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b25d20547b676a5063d67c7",
+   "due": "2026-12-19T02:33+00:00"
+  }
+ },
+ "opinionpulse-tracking-opinion-on-education-issues": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b25d2056bf2cf66f5e431b5",
+   "due": "2026-12-19T02:53+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b25d20547b676a5063d67c9",
+   "due": "2026-12-19T03:13+00:00"
+  }
+ },
+ "fedregtracker-tracking-usda-rules-for-farms-and-food-businesses": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b25d2062b6ec5ec494c512d",
+   "due": "2026-12-19T03:33+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b25d206f769fff1151849eb",
+   "due": "2026-12-19T03:53+00:00"
+  }
+ },
+ "rolerank-networking-to-a-posting-using-alerts-to-prepare-outreach": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b25d206f769fff1151849fb",
+   "due": "2026-12-19T04:13+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b25d2069707a66600590635",
+   "due": "2026-12-19T04:33+00:00"
+  }
+ },
+ "realty-bingo-rental-search-alerts-for-students": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b25d2072b6ec5ec494c5470",
+   "due": "2026-12-19T04:53+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b25d2076bf2cf66f5e434cd",
+   "due": "2026-12-19T05:13+00:00"
+  }
+ },
+ "clinicaltracker-mental-health-trials-tracking-neutrally": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b25d207f769fff115184d5f",
+   "due": "2026-12-19T05:33+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b25d20847b676a5063d6ddd",
+   "due": "2026-12-19T05:53+00:00"
+  }
  }
 }
