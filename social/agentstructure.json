@@ -7930,5 +7930,53 @@
    "post_id": "6b2735c2cdca2b4c2a51bcf1",
    "due": "2026-12-20T06:31+00:00"
   }
+ },
+ "realty-bingo-with-gumloop": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b280e63c7a6e541bd4fd544",
+   "due": "2026-12-20T17:35+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b280e63cdca2b4c2a9d966f",
+   "due": "2026-12-20T17:55+00:00"
+  }
+ },
+ "political-prediction-signals-with-gumloop": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b280e63cdca2b4c2a9d9670",
+   "due": "2026-12-20T18:15+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b280e64c7a6e541bd4fd593",
+   "due": "2026-12-20T18:35+00:00"
+  }
+ },
+ "opinionpulse-with-gumloop": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b280e64cdca2b4c2a9d9696",
+   "due": "2026-12-20T18:55+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b280e6578d95f3ab203636b",
+   "due": "2026-12-20T19:15+00:00"
+  }
+ },
+ "clinicaltracker-with-gumloop": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b280e6578d95f3ab203636c",
+   "due": "2026-12-20T19:35+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b280e651ade8fa540ae6fe8",
+   "due": "2026-12-20T19:55+00:00"
+  }
  }
 }
