@@ -7846,5 +7846,89 @@
    "post_id": "6b26b9b3c7a6e541bdd80625",
    "due": "2026-12-19T19:41+00:00"
   }
+ },
+ "localeventstracker-date-night-alerts-for-couples": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b2735c0544619e160d67193",
+   "due": "2026-12-20T02:11+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b2735c0ba690c34a11283fd",
+   "due": "2026-12-20T02:31+00:00"
+  }
+ },
+ "catholic-reminders-ordinary-time-finding-rhythm": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b2735c0ba690c34a11283fe",
+   "due": "2026-12-20T02:51+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b2735c0ba690c34a11283ff",
+   "due": "2026-12-20T03:11+00:00"
+  }
+ },
+ "roundup-self-hosted-assistants-and-agentstructure-alerts": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b2735c0ba690c34a1128400",
+   "due": "2026-12-20T03:31+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b2735c1cdca2b4c2a51bccd",
+   "due": "2026-12-20T03:51+00:00"
+  }
+ },
+ "explainer-the-five-minute-morning-alert-review": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b2735c1c7a6e541bd02ab35",
+   "due": "2026-12-20T04:11+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b2735c1544619e160d67194",
+   "due": "2026-12-20T04:31+00:00"
+  }
+ },
+ "bundle-alerts-for-construction-companies-contracts-and-permits-related-rules": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b2735c1544619e160d67195",
+   "due": "2026-12-20T04:51+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b2735c2544619e160d67196",
+   "due": "2026-12-20T05:11+00:00"
+  }
+ },
+ "govcontractfinder-with-telegram": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b2735c2425e7504c473aef3",
+   "due": "2026-12-20T05:31+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b2735c2544619e160d67197",
+   "due": "2026-12-20T05:51+00:00"
+  }
+ },
+ "bundle-alerts-for-solar-and-clean-energy-businesses-rules-and-contracts": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b2735c2c7a6e541bd02ab36",
+   "due": "2026-12-20T06:11+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b2735c2cdca2b4c2a51bcf1",
+   "due": "2026-12-20T06:31+00:00"
+  }
  }
 }
