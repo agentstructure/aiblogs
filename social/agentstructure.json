@@ -7978,5 +7978,125 @@
    "post_id": "6b280e651ade8fa540ae6fe8",
    "due": "2026-12-20T19:55+00:00"
   }
+ },
+ "political-prediction-signals-how-to-avoid-being-fooled-by-a-viral-political-post": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b299451715798936f795673",
+   "due": "2026-12-21T21:19+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b299451d1fda78298b90597",
+   "due": "2026-12-21T21:39+00:00"
+  }
+ },
+ "opinionpulse-tracking-opinion-on-technology-and-privacy": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b299451715798936f795674",
+   "due": "2026-12-21T21:59+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b299452d1fda78298b906b0",
+   "due": "2026-12-21T22:19+00:00"
+  }
+ },
+ "rolerank-interview-prep-triggered-by-a-match-alert": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b299452d1fda78298b906b1",
+   "due": "2026-12-21T22:39+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b299452715798936f795676",
+   "due": "2026-12-21T22:59+00:00"
+  }
+ },
+ "govcontractfinder-construction-and-trades-federal-opportunities-for-contractor": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b299453ea0c81de3754b4fa",
+   "due": "2026-12-21T23:19+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b299453715798936f795678",
+   "due": "2026-12-21T23:39+00:00"
+  }
+ },
+ "fedregtracker-tracking-transportation-rules-for-carriers-and-fleets": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b299453ea0c81de3754b739",
+   "due": "2026-12-21T23:59+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b299454d1fda78298b90a4f",
+   "due": "2026-12-22T00:19+00:00"
+  }
+ },
+ "clinicaltracker-neurology-and-alzheimer-s-trial-tracking": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b299454ea0c81de3754b73a",
+   "due": "2026-12-22T00:39+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b299454ea0c81de3754b73c",
+   "due": "2026-12-22T00:59+00:00"
+  }
+ },
+ "rolerank-with-warp": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b299454bbee64b4564ad4a9",
+   "due": "2026-12-22T01:19+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b299455d1fda78298b90a52",
+   "due": "2026-12-22T01:39+00:00"
+  }
+ },
+ "localeventstracker-with-gumloop": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b299455bbee64b4564ad4ac",
+   "due": "2026-12-22T01:59+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b299455ea0c81de3754b73f",
+   "due": "2026-12-22T02:19+00:00"
+  }
+ },
+ "govcontractfinder-with-warp": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b299456bbee64b4564ad4af",
+   "due": "2026-12-22T02:39+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b299456de49ca2bc5f508b1",
+   "due": "2026-12-22T02:59+00:00"
+  }
+ },
+ "catholic-reminders-with-warp": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b299456bbee64b4564ad4b0",
+   "due": "2026-12-22T03:19+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b299456ea0c81de3754b747",
+   "due": "2026-12-22T03:39+00:00"
+  }
  }
 }
