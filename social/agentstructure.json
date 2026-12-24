@@ -8350,5 +8350,101 @@
    "post_id": "6b2c1a5cfed285a1a8f89529",
    "due": "2026-12-24T01:34+00:00"
   }
+ },
+ "catholic-reminders-praying-for-the-deceased-november-devotions": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b2c94d2a67e7d5caa6b3608",
+   "due": "2026-12-24T03:58+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b2c94d3f4651c6202d13979",
+   "due": "2026-12-24T04:18+00:00"
+  }
+ },
+ "bundle-alerts-for-journalists-filings-rules-markets-and-events": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b2c94d319ced2050a8d3cec",
+   "due": "2026-12-24T04:38+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b2c94d3a67e7d5caa6b360f",
+   "due": "2026-12-24T04:58+00:00"
+  }
+ },
+ "roundup-alerts-for-ai-coding-assistants-building-on-the-api": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b2c94d319ced2050a8d3cf2",
+   "due": "2026-12-24T05:18+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b2c94d4f3f624c49fb66666",
+   "due": "2026-12-24T05:38+00:00"
+  }
+ },
+ "explainer-how-to-start-with-one-alert-and-add-more-slowly": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b2c94d419ced2050a8d3cf4",
+   "due": "2026-12-24T05:58+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b2c94d4f3f624c49fb66668",
+   "due": "2026-12-24T06:18+00:00"
+  }
+ },
+ "bundle-alerts-for-researchers-trials-filings-and-rules": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b2c94d4cf4001168b50f2c9",
+   "due": "2026-12-24T06:38+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b2c94d52880381f1930e553",
+   "due": "2026-12-24T06:58+00:00"
+  }
+ },
+ "rolerank-with-telegram": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b2c94d5f3f624c49fb6666b",
+   "due": "2026-12-24T07:18+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b2c94d5b187c1e57c96fba4",
+   "due": "2026-12-24T07:38+00:00"
+  }
+ },
+ "explainer-common-mistakes-when-setting-up-alerts": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b2c94d5b187c1e57c96fba5",
+   "due": "2026-12-24T07:58+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b2c94d6f3f624c49fb6666c",
+   "due": "2026-12-24T08:18+00:00"
+  }
+ },
+ "sec-stock-signals-filing-alerts-for-teachers-of-finance-and-their-students": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b2c94d6cf4001168b50f308",
+   "due": "2026-12-24T08:38+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b2c94d6f3f624c49fb6666d",
+   "due": "2026-12-24T08:58+00:00"
+  }
  }
 }
