@@ -8446,5 +8446,53 @@
    "post_id": "6b2c94d6f3f624c49fb6666d",
    "due": "2026-12-24T08:58+00:00"
   }
+ },
+ "sec-stock-signals-with-cline": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b2d683f799bc4be8f308779",
+   "due": "2026-12-24T19:00+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b2d683f17c09749fe130040",
+   "due": "2026-12-24T19:20+00:00"
+  }
+ },
+ "rolerank-with-cline": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b2d683f17c09749fe130041",
+   "due": "2026-12-24T19:40+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b2d68407d6a8c0c2288cf8f",
+   "due": "2026-12-24T20:00+00:00"
+  }
+ },
+ "govcontractfinder-with-cline": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b2d684061e424a9f8af8991",
+   "due": "2026-12-24T20:20+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b2d684061e424a9f8af8992",
+   "due": "2026-12-24T20:40+00:00"
+  }
+ },
+ "fedregtracker-with-cline": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b2d684017c09749fe13004c",
+   "due": "2026-12-24T21:00+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b2d6841bc1a406ff0b7ca59",
+   "due": "2026-12-24T21:20+00:00"
+  }
  }
 }
