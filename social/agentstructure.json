@@ -8494,5 +8494,101 @@
    "post_id": "6b2d6841bc1a406ff0b7ca59",
    "due": "2026-12-24T21:20+00:00"
   }
+ },
+ "political-prediction-signals-local-elections-finding-signals-when-coverage-is-thin": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b2dde9b3b7750b7ea63a235",
+   "due": "2026-12-25T03:25+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b2dde9b3b7750b7ea63a236",
+   "due": "2026-12-25T03:45+00:00"
+  }
+ },
+ "opinionpulse-campus-and-student-government-opinion-tracking": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b2dde9b1190b2fe846cb2d1",
+   "due": "2026-12-25T04:05+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b2dde9cb153ef714d003874",
+   "due": "2026-12-25T04:25+00:00"
+  }
+ },
+ "fedregtracker-tracking-education-rules-for-schools-and-colleges": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b2dde9c6a8dfd2bf79bfd9f",
+   "due": "2026-12-25T04:45+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b2dde9c9150bd720a158574",
+   "due": "2026-12-25T05:05+00:00"
+  }
+ },
+ "clinicaltracker-vaccine-trial-tracking-what-the-registry-shows": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b2dde9cb153ef714d003886",
+   "due": "2026-12-25T05:25+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b2dde9d6a8dfd2bf79bfdb1",
+   "due": "2026-12-25T05:45+00:00"
+  }
+ },
+ "govcontractfinder-cybersecurity-contracts-for-small-firms": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b2dde9d3b7750b7ea63a5f9",
+   "due": "2026-12-25T06:05+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b2dde9d6a8dfd2bf79c0074",
+   "due": "2026-12-25T06:25+00:00"
+  }
+ },
+ "rolerank-how-to-follow-startups-hiring-in-your-field": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b2dde9e20526577bb2de7b7",
+   "due": "2026-12-25T06:45+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b2dde9eb153ef714d003927",
+   "due": "2026-12-25T07:05+00:00"
+  }
+ },
+ "localeventstracker-accessible-events-what-to-check-before-you-go": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b2dde9eb153ef714d003986",
+   "due": "2026-12-25T07:25+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b2dde9e2b0a871074a7401f",
+   "due": "2026-12-25T07:45+00:00"
+  }
+ },
+ "realty-bingo-buying-in-a-new-state-a-remote-search-routine": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b2dde9f1444d0e1aa21047d",
+   "due": "2026-12-25T08:05+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b2dde9fb153ef714d003987",
+   "due": "2026-12-25T08:25+00:00"
+  }
  }
 }
