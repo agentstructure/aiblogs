@@ -8638,5 +8638,101 @@
    "post_id": "6b2eb96873b72b98a4c94300",
    "due": "2026-12-25T21:18+00:00"
   }
+ },
+ "catholic-reminders-patron-saints-finding-yours": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b2f2e122b0a8710741461e0",
+   "due": "2026-12-26T03:16+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b2f2e133b7750b7eacff134",
+   "due": "2026-12-26T03:36+00:00"
+  }
+ },
+ "bundle-alerts-for-policy-analysts-rules-posts-and-markets": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b2f2e132b0a8710741461f9",
+   "due": "2026-12-26T03:56+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b2f2e1320526577bb9b885a",
+   "due": "2026-12-26T04:16+00:00"
+  }
+ },
+ "roundup-ai-assistants-for-small-business-where-alerts-fit": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b2f2e141190b2fe84d95b7f",
+   "due": "2026-12-26T04:36+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b2f2e143b7750b7eacff137",
+   "due": "2026-12-26T04:56+00:00"
+  }
+ },
+ "explainer-how-to-measure-whether-alerts-are-helping-you": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b2f2e146a8dfd2bf70a5a77",
+   "due": "2026-12-26T05:16+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b2f2e14b240e18b87c3de19",
+   "due": "2026-12-26T05:36+00:00"
+  }
+ },
+ "bundle-alerts-for-city-council-staffers-rules-events-and-opinion": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b2f2e156a8dfd2bf70a5a78",
+   "due": "2026-12-26T05:56+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b2f2e151190b2fe84d95bb8",
+   "due": "2026-12-26T06:16+00:00"
+  }
+ },
+ "rolerank-with-poe": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b2f2e1520526577bb9b885d",
+   "due": "2026-12-26T06:36+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b2f2e156a8dfd2bf70a5a79",
+   "due": "2026-12-26T06:56+00:00"
+  }
+ },
+ "explainer-back-to-school-alerts-for-parents-and-teachers": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b2f2e1520526577bb9b886c",
+   "due": "2026-12-26T07:16+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b2f2e16b240e18b87c3de26",
+   "due": "2026-12-26T07:36+00:00"
+  }
+ },
+ "sec-stock-signals-small-cap-filings-why-they-move-first-on-paper": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b2f2e161190b2fe84d95bc2",
+   "due": "2026-12-26T07:56+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b2f2e163b7750b7eacff13a",
+   "due": "2026-12-26T08:16+00:00"
+  }
  }
 }
