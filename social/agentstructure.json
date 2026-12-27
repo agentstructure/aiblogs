@@ -8782,5 +8782,101 @@
    "post_id": "6b2ffc30eecc05c0d3990c1f",
    "due": "2026-12-26T20:16+00:00"
   }
+ },
+ "opinionpulse-how-reporters-use-polling-alerts-for-deadline-stories": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b3060e26a8dfd2bf7772dac",
+   "due": "2026-12-27T01:05+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b3060e337f76de5f0b35c0f",
+   "due": "2026-12-27T01:25+00:00"
+  }
+ },
+ "political-prediction-signals-newsroom-workflow-monitoring-political-signals-overnight": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b3060e308ffecf39eb4870f",
+   "due": "2026-12-27T01:45+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b3060e3eecc05c0d3befdd8",
+   "due": "2026-12-27T02:05+00:00"
+  }
+ },
+ "fedregtracker-tracking-healthcare-rules-for-providers-and-insurers": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b3060e36a8dfd2bf7772fce",
+   "due": "2026-12-27T02:25+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b3060e4e8ca6160c709b5f5",
+   "due": "2026-12-27T02:45+00:00"
+  }
+ },
+ "clinicaltracker-device-and-diagnostic-trials": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b3060e46a8dfd2bf7772fd0",
+   "due": "2026-12-27T03:05+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b3060e46a8dfd2bf7772fd1",
+   "due": "2026-12-27T03:25+00:00"
+  }
+ },
+ "govcontractfinder-training-and-education-contracts": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b3060e437f76de5f0b35c10",
+   "due": "2026-12-27T03:45+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b3060e4b240e18b872fe1b9",
+   "due": "2026-12-27T04:05+00:00"
+  }
+ },
+ "rolerank-nonprofit-and-public-sector-job-tracking": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b3060e537f76de5f0b35c11",
+   "due": "2026-12-27T04:25+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b3060e56a8dfd2bf7772fd4",
+   "due": "2026-12-27T04:45+00:00"
+  }
+ },
+ "localeventstracker-student-events-and-campus-nightlife": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b3060e56a8dfd2bf7772fd5",
+   "due": "2026-12-27T05:05+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b3060e63b7750b7ea3c7851",
+   "due": "2026-12-27T05:25+00:00"
+  }
+ },
+ "realty-bingo-price-changes-over-time-how-to-read-a-listing-s-history": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b3060e6eecc05c0d3befe81",
+   "due": "2026-12-27T05:45+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b3060e637f76de5f0b35fd0",
+   "due": "2026-12-27T06:05+00:00"
+  }
  }
 }
