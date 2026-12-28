@@ -8926,5 +8926,101 @@
    "post_id": "6b31533d463a1e36787d92cf",
    "due": "2026-12-27T20:39+00:00"
   }
+ },
+ "bundle-alerts-for-campaign-volunteers-opinion-posts-and-events": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b31c57c65381f754b7b1ba6",
+   "due": "2026-12-28T02:27+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b31c57c65381f754b7b1ba7",
+   "due": "2026-12-28T02:47+00:00"
+  }
+ },
+ "catholic-reminders-catholic-homeschool-daily-rhythm": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b31c57ccd21efd262d8eda1",
+   "due": "2026-12-28T03:07+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b31c57d31208f43e1cd7eeb",
+   "due": "2026-12-28T03:27+00:00"
+  }
+ },
+ "explainer-tax-season-filings-rules-and-deadlines-to-follow": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b31c57dda623337d2673288",
+   "due": "2026-12-28T03:47+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b31c57d65381f754b7b1bab",
+   "due": "2026-12-28T04:07+00:00"
+  }
+ },
+ "bundle-alerts-for-community-college-career-centers": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b31c57d7b4f623d92b7aa66",
+   "due": "2026-12-28T04:27+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b31c57eda623337d267328a",
+   "due": "2026-12-28T04:47+00:00"
+  }
+ },
+ "roundup-ai-assistants-for-families-where-alerts-fit": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b31c57e463a1e3678aac0aa",
+   "due": "2026-12-28T05:07+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b31c57eda623337d267328d",
+   "due": "2026-12-28T05:27+00:00"
+  }
+ },
+ "rolerank-with-le-chat": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b31c57f463a1e3678aac0ad",
+   "due": "2026-12-28T05:47+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b31c57f31208f43e1cd7eec",
+   "due": "2026-12-28T06:07+00:00"
+  }
+ },
+ "explainer-open-enrollment-season-rules-and-deadlines-that-matter": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b31c57fcd21efd262d8edc8",
+   "due": "2026-12-28T06:27+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b31c58031208f43e1cd7eee",
+   "due": "2026-12-28T06:47+00:00"
+  }
+ },
+ "sec-stock-signals-following-biotech-filings-alongside-clinical-trial-news": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b31c580d04507edc8b89392",
+   "due": "2026-12-28T07:07+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b31c580cd21efd262d8edca",
+   "due": "2026-12-28T07:27+00:00"
+  }
  }
 }
