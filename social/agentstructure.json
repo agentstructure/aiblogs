@@ -9022,5 +9022,53 @@
    "post_id": "6b31c580cd21efd262d8edca",
    "due": "2026-12-28T07:27+00:00"
   }
+ },
+ "realty-bingo-with-copilotstudio": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b32e2c0308dc3a0c64f86a3",
+   "due": "2026-12-28T22:44+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b32e2c013c76ae062fc7033",
+   "due": "2026-12-28T23:04+00:00"
+  }
+ },
+ "political-prediction-signals-with-copilotstudio": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b32e2c087798c4a5e5c81b0",
+   "due": "2026-12-28T23:24+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b32e2c187798c4a5e5c81b2",
+   "due": "2026-12-28T23:44+00:00"
+  }
+ },
+ "localeventstracker-with-copilotstudio": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b32e2c187798c4a5e5c81b3",
+   "due": "2026-12-29T00:04+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b32e2c126472f34b88cffa7",
+   "due": "2026-12-29T00:24+00:00"
+  }
+ },
+ "catholic-reminders-with-zed": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b32e2c1bea32627000e3238",
+   "due": "2026-12-29T00:44+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b32e2c287798c4a5e5c81b5",
+   "due": "2026-12-29T01:04+00:00"
+  }
  }
 }
