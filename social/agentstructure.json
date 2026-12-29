@@ -9070,5 +9070,101 @@
    "post_id": "6b32e2c287798c4a5e5c81b5",
    "due": "2026-12-29T01:04+00:00"
   }
+ },
+ "political-prediction-signals-teaching-civics-with-live-political-signals": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b33362e7ea0379e2214ff11",
+   "due": "2026-12-29T04:40+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b33362ff01cea63a0d2871b",
+   "due": "2026-12-29T05:00+00:00"
+  }
+ },
+ "opinionpulse-combining-prediction-markets-and-polls-for-a-fuller-picture": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b33362ff01cea63a0d2871d",
+   "due": "2026-12-29T05:20+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b33362f13c76ae0621a5313",
+   "due": "2026-12-29T05:40+00:00"
+  }
+ },
+ "clinicaltracker-how-sponsors-and-sites-appear-in-registry-entries": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b33362f5a6ad1030a1ebbae",
+   "due": "2026-12-29T06:00+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b3336307cf40506c874f171",
+   "due": "2026-12-29T06:20+00:00"
+  }
+ },
+ "govcontractfinder-healthcare-and-va-opportunities": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b3336302e0f5d2fa052a509",
+   "due": "2026-12-29T06:40+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b3336304d86a6890eb79ae5",
+   "due": "2026-12-29T07:00+00:00"
+  }
+ },
+ "fedregtracker-tracking-trade-and-customs-notices": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b33363028d8733306e1955b",
+   "due": "2026-12-29T07:20+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b3336307ea0379e2214ff26",
+   "due": "2026-12-29T07:40+00:00"
+  }
+ },
+ "rolerank-healthcare-job-alerts-for-nurses-and-techs": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b33363113c76ae0621a5315",
+   "due": "2026-12-29T08:00+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b33363113c76ae0621a5316",
+   "due": "2026-12-29T08:20+00:00"
+  }
+ },
+ "localeventstracker-tracking-presales-and-on-sale-dates": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b3336317cf40506c874f172",
+   "due": "2026-12-29T08:40+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b3336312e0f5d2fa052a519",
+   "due": "2026-12-29T09:00+00:00"
+  }
+ },
+ "realty-bingo-what-back-on-market-can-mean": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b33363128d8733306e1955c",
+   "due": "2026-12-29T09:20+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b3336322e0f5d2fa052a51a",
+   "due": "2026-12-29T09:40+00:00"
+  }
  }
 }
