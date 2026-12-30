@@ -9214,5 +9214,101 @@
    "post_id": "6b3410ecf825697b226894ce",
    "due": "2026-12-29T22:33+00:00"
   }
+ },
+ "fedregtracker-with-muse": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b345c79131484acae440910",
+   "due": "2026-12-30T01:35+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b345c7957756705bf87fd46",
+   "due": "2026-12-30T01:55+00:00"
+  }
+ },
+ "catholic-reminders-catholic-college-students-staying-rooted": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b345c79f825697b228753cb",
+   "due": "2026-12-30T02:15+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b345c7aee76f8b08e3ce6df",
+   "due": "2026-12-30T02:35+00:00"
+  }
+ },
+ "explainer-holiday-travel-and-events-planning-with-alerts": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b345c7a83506ddadd05ca5d",
+   "due": "2026-12-30T02:55+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b345c7a2a68e87cc69e6321",
+   "due": "2026-12-30T03:15+00:00"
+  }
+ },
+ "roundup-messaging-apps-as-alert-channels-whatsapp-imessage-sms": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b345c7b929979eff78a0329",
+   "due": "2026-12-30T03:35+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b345c7b816c717eb7673daf",
+   "due": "2026-12-30T03:55+00:00"
+  }
+ },
+ "bundle-alerts-for-libraries-events-and-public-information": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b345c7b83506ddadd05ca6e",
+   "due": "2026-12-30T04:15+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b345c7b83506ddadd05ca6f",
+   "due": "2026-12-30T04:35+00:00"
+  }
+ },
+ "sec-stock-signals-following-bank-filings-without-a-finance-degree": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b345c7dee76f8b08e3ce7d2",
+   "due": "2026-12-30T04:55+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b345c7dee76f8b08e3ce7f3",
+   "due": "2026-12-30T05:15+00:00"
+  }
+ },
+ "political-prediction-signals-political-alerts-for-your-book-club-or-discussion-group": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b345c7e816c717eb7673f3e",
+   "due": "2026-12-30T05:35+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b345c7e2a68e87cc69e64a8",
+   "due": "2026-12-30T05:55+00:00"
+  }
+ },
+ "opinionpulse-a-skeptic-s-guide-to-real-time-opinion": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b345c7f57756705bf87fdd5",
+   "due": "2026-12-30T06:15+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b345c80ee76f8b08e3ce845",
+   "due": "2026-12-30T06:35+00:00"
+  }
  }
 }
