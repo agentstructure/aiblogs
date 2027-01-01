@@ -9502,5 +9502,77 @@
    "post_id": "6b36b24dbb0f54f22d0de492",
    "due": "2026-12-31T22:26+00:00"
   }
+ },
+ "explainer-year-end-federal-fiscal-year-and-contract-timing": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b37005685d68a419cf43d5f",
+   "due": "2027-01-01T01:39+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b3700574ded4d9c91b29a14",
+   "due": "2027-01-01T01:59+00:00"
+  }
+ },
+ "explainer-graduation-season-job-alerts": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b370057392b2fb2d372aed0",
+   "due": "2027-01-01T02:19+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b3700571ce30ac4b7c75d76",
+   "due": "2027-01-01T02:39+00:00"
+  }
+ },
+ "bundle-how-a-small-team-uses-agentstructure-as-its-morning-briefing": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b3700571ce30ac4b7c75db3",
+   "due": "2027-01-01T02:59+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b3700577dc5efb273f9950b",
+   "due": "2027-01-01T03:19+00:00"
+  }
+ },
+ "roundup-email-digests-vs-instant-texts-a-decision-guide": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b3700574ded4d9c91b29a1e",
+   "due": "2027-01-01T03:39+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b37005857624d7ef77e85f8",
+   "due": "2027-01-01T03:59+00:00"
+  }
+ },
+ "political-prediction-signals-redistricting-and-its-market-chatter-explained": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b37005857624d7ef77e85f9",
+   "due": "2027-01-01T04:19+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b3700584ded4d9c91b29a1f",
+   "due": "2027-01-01T04:39+00:00"
+  }
+ },
+ "sec-stock-signals-staying-informed-during-a-market-sell-off-without-panic": {
+  "6ac927b26a5c39ccb664749c": {
+   "service": "twitter",
+   "post_id": "6b370058bb0f54f22d2dedcd",
+   "due": "2027-01-01T04:59+00:00"
+  },
+  "6ac926da6a5c39ccb6646e55": {
+   "service": "linkedin",
+   "post_id": "6b3700587dc5efb273f9950c",
+   "due": "2027-01-01T05:19+00:00"
+  }
  }
 }
